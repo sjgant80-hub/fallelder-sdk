@@ -1,0 +1,24 @@
+{
+  "name": "@ai-native-solutions/fallelder-sdk",
+  "version": "1.0.0",
+  "description": "fallelder SDK · sovereign single-file library extracted from fallelder/index.html",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": ["src", "docs", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/",
+    "smoke": "node examples/smoke.js"
+  },
+  "keywords": ["fallelder", "sdk", "sovereign", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/fallelder-sdk.git"
+  },
+  "homepage": "https://sjgant80-hub.github.io/fallelder-sdk/",
+  "publishConfig": {
+    "access": "public"
+  }
+}
